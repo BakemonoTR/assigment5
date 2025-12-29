@@ -1,12 +1,18 @@
 import { useState } from "react";
-import ProductListFunction from "./components/ProductList";
+import ProductList from "./components/ProductList";
+
 
 
 
 function ToggleProducts() {
 
   const [showProducts,setShowProducts] = useState(false);
+  const [name,setName] = useState("");
+  const [readyName,setReadyName] = useState("");
 
+  const buttonClick = () => {
+    setReadyName(name)}
+  
   const ClickControl = () => {
     setShowProducts(!showProducts);
 
@@ -15,16 +21,15 @@ function ToggleProducts() {
       <div>
         <h1>React Product Dashboard</h1>
 
-        <input type="text"
-        placeholder="your name"
-        />
-        
-        <button onClick={ClickControl}>
+          <input type="text" placeholder="your name" value={name} onChange={(e) => setName(e.target.value)}  />
+          <button onClick={buttonClick}>Send</button>
+          <p>Hello {readyName}</p>
+          <button onClick={ClickControl}>
           {showProducts ? "Hide Products" : "Show Products"}
         </button>
         
 
-        {showProducts && (<div className="list"><ProductListFunction></ProductListFunction></div>)}
+        {showProducts && (<div className="list"><ProductList></ProductList></div>)}
 
 
       </div>

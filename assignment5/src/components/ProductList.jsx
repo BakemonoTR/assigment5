@@ -1,4 +1,6 @@
-function ProductListFunction() {
+import Product from "./Product";
+
+function ProductList() {
     const ProductArray = [
   { id: 1, title: "Laptop", price: 1200 },
   { id: 2, title: "Phone", price: 800 },
@@ -9,15 +11,12 @@ function ProductListFunction() {
             <div >
                 {ProductArray.map((product) =>(
 
-                    
-               <div key={product.id}>
-                    <h3>{product.title}</h3>
-
-               </div>            
-
+                <Product key= {product.id}
+                title={product.title}
+                price = {product.price}
                 
                 
-                
+                />
                 
                 
                 ))}
@@ -29,4 +28,4 @@ function ProductListFunction() {
 
 }
 
-export default ProductListFunction;
+export default ProductList;

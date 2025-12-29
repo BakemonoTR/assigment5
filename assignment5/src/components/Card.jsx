@@ -14,3 +14,4 @@ function myBox(props) {
 
 
 }
+export default myBox;
