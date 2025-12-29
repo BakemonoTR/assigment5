@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import ProductListFunction from "./components/ProductList";
 
 
 
@@ -13,11 +13,18 @@ function ToggleProducts() {
   };
   return (
       <div>
-        <button onClick={ClickControl}>
-          {showProducts ? "Hide" : "Show"}
-        </button>
+        <h1>React Product Dashboard</h1>
 
-        {showProducts && <div className="list">list here</div>}
+        <input type="text"
+        placeholder="your name"
+        />
+        
+        <button onClick={ClickControl}>
+          {showProducts ? "Hide Products" : "Show Products"}
+        </button>
+        
+
+        {showProducts && (<div className="list"><ProductListFunction></ProductListFunction></div>)}
 
 
       </div>
@@ -29,3 +36,4 @@ function ToggleProducts() {
   )
 
 }
+export default ToggleProducts;
