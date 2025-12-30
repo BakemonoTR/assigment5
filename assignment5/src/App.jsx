@@ -23,7 +23,7 @@ function ToggleProducts() {
 
           <input type="text" placeholder="your name" value={name} onChange={(e) => setName(e.target.value)}  />
           <button onClick={buttonClick}>Send</button>
-          <p>Hello {readyName}</p>
+          {readyName && <p>Hello {readyName}</p>}
           <button onClick={ClickControl}>
           {showProducts ? "Hide Products" : "Show Products"}
         </button>
