@@ -18,12 +18,15 @@ function ToggleProducts() {
 
   };
   return (
-      <div>
+      <div >
+        
         <h1>React Product Dashboard</h1>
-
-          <input type="text" placeholder="your name" value={name} onChange={(e) => setName(e.target.value)}  />
+          <div>
+             <input type="text" placeholder="your name" value={name} onChange={(e) => setName(e.target.value)}  />
           <button onClick={buttonClick}>Send</button>
           {readyName && <p>Hello {readyName}</p>}
+          </div>
+         
           <button onClick={ClickControl}>
           {showProducts ? "Hide Products" : "Show Products"}
         </button>
